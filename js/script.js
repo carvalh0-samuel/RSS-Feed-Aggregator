@@ -7,7 +7,8 @@ const feeds = [
     { nome: 'InfoMoney', cor: '#087f5b', url: 'https://www.infomoney.com.br/feed/' },
     { nome: 'G1 DF', cor: '#d9480f', url: 'https://g1.globo.com/rss/g1/df/distrito-federal/' },
     { nome: 'Canaltech', cor: '#1864ab', url: 'https://canaltech.com.br/rss/' },
-    { nome: 'Gizmodo', cor: '#5f3dc4', url: 'https://gizmodo.uol.com.br/feed/' }
+    { nome: 'Gazeta do Povo', cor: '#1864ab', url: 'https://www.gazetadopovo.com.br/feed/rss/ultimas-noticias.xml' },
+    { nome: 'BBC News Brasil', cor: '#b80000', url: 'http://www.bbc.co.uk/portuguese/index.xml' }
 ];
 
 const NOTICIAS_POR_FONTE = 6;
