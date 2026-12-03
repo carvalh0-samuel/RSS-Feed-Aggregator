@@ -2,6 +2,8 @@
 
 Um agregador de notícias simples, dinâmico e responsivo desenvolvido inteiramente no Front-end. O projeto consome feeds RSS de grandes portais de jornalismo do Brasil em tempo real e exibe as informações em um formato de painel (cards).
 
+🔗 **Acesse o projeto online:** [https://carvalh0-samuel.github.io/RSS-Feed-Aggregator/](https://carvalh0-samuel.github.io/RSS-Feed-Aggregator/)
+
 ## 🚀 Funcionalidades
 
 *   **Consumo Multicontas:** Integração simultânea com múltiplos feeds RSS (G1, Folha de S.Paulo, Metrópoles, Jovem Pan, Conexão Política, CNN Brasil).
