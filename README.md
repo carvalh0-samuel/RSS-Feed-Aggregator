@@ -4,6 +4,11 @@ Um agregador de notícias simples, dinâmico e responsivo desenvolvido inteirame
 
 🔗 **Acesse o projeto online:** [https://carvalh0-samuel.github.io/RSS-Feed-Aggregator/](https://carvalh0-samuel.github.io/RSS-Feed-Aggregator/)
 
+## 📷 Captura de Tela
+<div align="center">
+<img src="./screenshots/Screenshot_1.png" alt="Tela Principal - Home" width="700" />
+</div>
+
 ## 🚀 Funcionalidades
 
 * **Múltiplas fontes:** carregamento simultâneo dos feeds de G1, G1 DF, CNN Brasil, Metrópoles, Jovem Pan, Conexão Política, InfoMoney e Canaltech, com até 6 notícias por fonte.
