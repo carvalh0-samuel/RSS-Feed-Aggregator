@@ -6,7 +6,7 @@ Um agregador de notícias simples, dinâmico e responsivo desenvolvido inteirame
 
 ## 🚀 Funcionalidades
 
-* **Múltiplas fontes:** carregamento simultâneo dos feeds de G1, G1 DF, CNN Brasil, Metrópoles, Jovem Pan, Conexão Política, InfoMoney, Canaltech e Gizmodo, com até 6 notícias por fonte.
+* **Múltiplas fontes:** carregamento simultâneo dos feeds de G1, G1 DF, CNN Brasil, Metrópoles, Jovem Pan, Conexão Política, InfoMoney e Canaltech, com até 6 notícias por fonte.
 * **Filtro por fonte:** a última escolha fica salva no navegador.
 * **Busca por título:** ignora acentos e diferenças entre maiúsculas e minúsculas.
 * **Salvar para depois:** notícias marcadas com estrela ficam na aba "★ Salvas".
