@@ -3,17 +3,26 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta http-equiv="refresh" content="120">
+    <meta name="color-scheme" content="light dark">
     <title>Painel de Notícias</title>
-    <link rel="stylesheet" href="css\style.css">
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>📰</text></svg>">
+    <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
     <header>
-        <h1>Notícias do Dia</h1>
+        <div class="topo">
+            <div>
+                <h1>Notícias do Dia</h1>
+                <p id="status" aria-live="polite">Carregando...</p>
+            </div>
+            <input id="busca" type="search" placeholder="Buscar no título..." aria-label="Buscar no título">
+            <button id="atualizar" type="button">↻ Atualizar</button>
+        </div>
+        <nav id="filtros" aria-label="Filtrar por fonte"></nav>
     </header>
 
     <main id="news-container" class="grid-container"></main>
 
-    <script src="js\script.js"></script>
+    <script src="js/script.js"></script>
 </body>
 </html>
